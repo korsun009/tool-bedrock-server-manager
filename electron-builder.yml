@@ -1,0 +1,27 @@
+appId: ru.tunyx.bedrockservers
+productName: Bedrock Серверы
+executableName: BedrockServers
+artifactName: Bedrock-Servers-${version}-Setup.${ext}
+asar: true
+afterPack: scripts/apply-fuses.cjs
+directories:
+  output: release
+  buildResources: resources
+files:
+  - out/**/*
+  - package.json
+win:
+  icon: resources/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Bedrock Серверы
+  include: build/installer.nsh
+publish: null
