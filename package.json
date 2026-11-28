@@ -1,6 +1,6 @@
 {
   "name": "bedrock-server-manager",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Русская панель управления Minecraft Bedrock Dedicated Server",
   "main": "./out/main/index.js",
   "author": {
@@ -11,11 +11,11 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/korsun009/bedrock-server-manager.git"
+    "url": "https://github.com/korsun009/tool-bedrock-server-manager.git"
   },
-  "homepage": "https://github.com/korsun009/bedrock-server-manager#readme",
+  "homepage": "https://github.com/korsun009/tool-bedrock-server-manager#readme",
   "bugs": {
-    "url": "https://github.com/korsun009/bedrock-server-manager/issues"
+    "url": "https://github.com/korsun009/tool-bedrock-server-manager/issues"
   },
   "engines": {
     "node": ">=22.12.0"
@@ -37,11 +37,11 @@
   },
   "dependencies": {
     "@fontsource/pixelify-sans": "5.3.0",
-    "adm-zip": "0.6.0",
+    "adm-zip": "0.6.1",
     "lucide-react": "0.544.0",
     "react": "19.2.8",
     "react-dom": "19.2.8",
-    "zod": "4.4.3"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@electron/fuses": "2.1.3",

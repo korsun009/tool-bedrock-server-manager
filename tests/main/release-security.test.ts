@@ -7,10 +7,10 @@ const projectRoot = join(import.meta.dirname, '..', '..')
 const require = createRequire(import.meta.url)
 
 describe('public release security', () => {
-  it('declares public MIT metadata for version 1.1.1', async () => {
+  it('declares MIT metadata and points to the public source repository', async () => {
     const value = JSON.parse(await readFile(join(projectRoot, 'package.json'), 'utf8')) as Record<string, unknown>
-    expect(value).toMatchObject({ version: '1.1.1', license: 'MIT', private: true })
-    expect(value).toHaveProperty('repository.url', 'https://github.com/korsun009/bedrock-server-manager.git')
+    expect(value).toMatchObject({ license: 'MIT', private: true })
+    expect(value).toHaveProperty('repository.url', 'https://github.com/korsun009/tool-bedrock-server-manager.git')
   })
 
   it('applies hardened Electron fuses after packaging', async () => {

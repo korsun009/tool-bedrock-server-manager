@@ -65,7 +65,7 @@ async function main() {
     await browser?.close().catch(() => undefined)
     if (child.exitCode === null) child.kill()
     await new Promise((resolveWait) => setTimeout(resolveWait, 500))
-    await rm(profile, { recursive: true, force: true })
+    await rm(profile, { recursive: true, force: true, maxRetries: 8, retryDelay: 250 })
   }
 }
 

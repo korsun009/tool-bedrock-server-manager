@@ -4,6 +4,14 @@
 Dedicated Server на Windows. Интерфейс работает локально и не требует облачной
 учётной записи.
 
+## Установка на Windows 10/11 (x64)
+
+Скачай файл `Bedrock-Servers-*-Setup.exe` из
+[GitHub Releases](https://github.com/korsun009/tool-bedrock-server-manager/releases/latest)
+и запусти установщик. Контрольная сумма SHA-256 приложена к выпуску.
+В приложении нажми «Добавить папку BDS» и выбери каталог с установленным
+Minecraft Bedrock Dedicated Server.
+
 ## Возможности
 
 - запуск, безопасная остановка и перезапуск BDS;
